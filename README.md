@@ -31,9 +31,6 @@ This project appears to be focused on regression analysis in the context of canc
 2. Open `Cancer Report.pdf` to view the analysis results
 3. Review the findings and methodology presented in the report
 
-## Requirements
-- PDF reader to view the Cancer Report
-- Git for version control
 
 ## Contributing
 This appears to be a research or analysis project. If you have additional analysis or findings to contribute, please:
@@ -41,11 +38,7 @@ This appears to be a research or analysis project. If you have additional analys
 2. Add your contributions
 3. Submit a pull request
 
-## License
-Please check the specific license terms for this project. If no license is specified, all rights are reserved.
-
 ## Contact
 For questions about this regression analysis project, please refer to the project maintainer or the contact information provided in the Cancer Report.
 
 ---
-*Last updated: August 2024* 
